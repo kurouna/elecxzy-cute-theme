@@ -16,7 +16,7 @@ Colors
 ・色だけのテーマです。権限は使わず、データも集めません
 ・シークレットウィンドウと、ウェブページの中の色は変わりません
 
-https://github.com/kurouna/-elecxzy-cute-theme
+https://github.com/kurouna/elecxzy-cute-theme
 ```
 
 ## 詳しい説明 (英語)
@@ -29,7 +29,7 @@ The frame and toolbar are a pink close to white, and background tabs are a sligh
 - Colors only: no permissions, no data collection
 - Incognito windows and colors inside web pages do not change
 
-https://github.com/kurouna/-elecxzy-cute-theme
+https://github.com/kurouna/elecxzy-cute-theme
 ```
 
 ## 画像
