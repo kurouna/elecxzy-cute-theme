@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "elecxzy Cute Theme",
+  "description": "__MSG_appDescription__",
+  "default_locale": "en",
+  "version": "1.0.0",
+  "icons": {
+    "128": "icons/128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [255, 236, 242],
+      "frame_inactive": [255, 236, 242],
+      "background_tab": [255, 209, 225],
+      "background_tab_inactive": [255, 209, 225],
+      "tab_background_text": [92, 74, 90],
+      "tab_background_text_inactive": [92, 74, 90, 0.9],
+      "toolbar": [255, 245, 248],
+      "toolbar_text": [92, 74, 90],
+      "toolbar_button_icon": [92, 74, 90],
+      "tab_text": [92, 74, 90],
+      "bookmark_text": [92, 74, 90],
+      "omnibox_background": [255, 236, 242],
+      "omnibox_text": [92, 74, 90],
+      "ntp_background": [255, 245, 248],
+      "ntp_text": [92, 74, 90],
+      "ntp_link": [92, 74, 90]
+    }
+  }
+}
